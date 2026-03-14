@@ -1,0 +1,52 @@
+# --- Python ---
+# Ignora arquivos compilados (.pyc) e cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignora pastas de distribuição e build
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+.pip-wheel-metadata/
+
+# Ignora ambiente virtual local
+# (Substitua 'env' pelo nome da sua pasta, se for diferente)
+env/
+venv/
+ENV/
+
+# --- Banco de Dados e Dados ---
+# Ignora o banco de dados SQLite local, pois a gestão cria um novo
+data/
+# Opcional: Se quiser commitar a pasta data, mas ignorar o banco:
+# data/urna.db
+
+# Ignora fotos de candidatos cadastradas localmente
+# Mantemos apenas a default.png (exceção)
+assets/fotos_candidatos/*
+!assets/fotos_candidatos/default.png
+
+# --- IDEs e Editores ---
+# Ignora configurações do VS Code
+.vscode/
+*.code-workspace
+
+# Ignora configurações do PyCharm
+.idea/
+
+# --- Sistema Operacional ---
+# Ignora arquivos temporários do Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
